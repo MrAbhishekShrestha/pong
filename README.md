@@ -13,6 +13,8 @@ A single-player Pong game built with TypeScript, RxJS and SVG.
 
 This project uses functional reactive programming to keep the game state immutable and driven by RxJS streams.
 
+See the full development write-up in [REPORT.md](REPORT.md).
+
 ## Features
 
 - Smooth animation with an interval-based observable game loop
@@ -31,18 +33,3 @@ From the project root:
 3. In another terminal, run:
    - `npx http-server . -p 8080`
 4. Open `http://localhost:8080`
-
-## Deployment
-
-This is a static web app, so no backend server is required.
-
-Just deploy the following files/folders to GitHub Pages or any static host:
-
-- `index.html`
-- `style.css`
-- `dist/pong.js`
-- optional: `dist/*.map`
-
-## Notes
-
-See the full development write-up in [REPORT.md](REPORT.md).

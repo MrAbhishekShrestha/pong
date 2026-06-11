@@ -1,0 +1,138 @@
+<!DOCTYPE
+    html>
+<html
+    lang="en">
+
+<head>
+    <meta
+        charset="UTF-8" />
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+    <title>
+        Pong
+        |
+        FRP
+        Game
+    </title>
+    <link
+        rel="stylesheet"
+        href="style.css" />
+    <script
+        src="./dist/pong.js"
+        defer></script>
+</head>
+
+<body>
+    <div
+        class="page-shell">
+        <main
+            class="page-content">
+            <section
+                class="game-section">
+                <div
+                    class="game-frame">
+                    <svg id="canvas"
+                        width="600"
+                        height="600"
+                        viewBox="0 0 600 600"></svg>
+                </div>
+            </section>
+
+            <aside
+                class="info-panel">
+                <div
+                    class="info-card">
+                    <div
+                        class="title-row">
+                        <h1>Pong
+                        </h1>
+                        <a class="github-link"
+                            href="https://github.com/your-username/your-repo"
+                            target="_blank"
+                            rel="noreferrer noopener"
+                            aria-label="GitHub repository">
+                            <svg viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path
+                                    d="M12 0.297C5.37 0.297 0 5.667 0 12.297c0 5.3 3.438 9.8 8.205 11.387.6.112.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.043-1.612-4.043-1.612-.546-1.387-1.333-1.756-1.333-1.756-1.09-.744.082-.729.082-.729 1.204.086 1.838 1.237 1.838 1.237 1.07 1.832 2.807 1.303 3.492.997.108-.775.418-1.303.76-1.603-2.665-.304-5.467-1.333-5.467-5.93 0-1.31.47-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.323 3.3 1.23a11.49 11.49 0 0 1 3.003-.403c1.018.005 2.044.138 3.003.403 2.29-1.553 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.37.815 1.1.815 2.22 0 1.603-.015 2.896-.015 3.288 0 .32.216.695.825.576C20.565 22.092 24 17.592 24 12.297 24 5.667 18.63.297 12 .297z" />
+                            </svg>
+                        </a>
+                    </div>
+                    <ul>
+                        <li>Use
+                            <strong>ArrowUp</strong>
+                            and
+                            <strong>ArrowDown</strong>
+                            to
+                            move
+                            the
+                            right
+                            paddle.
+                        </li>
+                        <li>The
+                            left
+                            paddle
+                            is
+                            controlled
+                            by
+                            the
+                            game
+                            AI.
+                        </li>
+                        <li>The
+                            ball
+                            speeds
+                            up
+                            when
+                            it
+                            hits
+                            the
+                            top
+                            quarter
+                            of
+                            a
+                            paddle.
+                        </li>
+                        <li>First
+                            player
+                            to
+                            <strong>7
+                                points</strong>
+                            wins.
+                        </li>
+                        <li>After
+                            the
+                            game
+                            ends,
+                            click
+                            the
+                            restart
+                            prompt
+                            to
+                            play
+                            again.
+                        </li>
+                    </ul>
+                </div>
+
+                <div
+                    class="start-card">
+                    <p>The
+                        game
+                        begins
+                        automatically
+                        when
+                        the
+                        page
+                        loads.
+                        Have
+                        fun!
+                    </p>
+                </div>
+            </aside>
+        </main>
+    </div>
+</body>
+
+</html>

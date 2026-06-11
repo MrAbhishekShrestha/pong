@@ -1,0 +1,225 @@
+﻿:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef4fb;
+  color: #2a2d3e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top, #ffffff 0%, #eef4fb 35%, #e4eff7 100%);
+}
+
+.page-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 36px;
+}
+
+.site-header,
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(32, 47, 80, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.site-header {
+  padding: 20px 24px;
+  box-shadow: 0 22px 50px rgba(42, 69, 108, 0.08);
+  margin-bottom: 28px;
+}
+
+.brand-group {
+  display: grid;
+  gap: 6px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #63718d;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.3rem, 3vw, 3rem);
+  line-height: 1.02;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #2a2d3e;
+  background: rgba(46, 63, 94, 0.08);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.github-link:hover {
+  transform: translateY(-2px);
+  background: rgba(46, 63, 94, 0.15);
+}
+
+.github-link svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+.page-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+
+.game-section {
+  display: grid;
+  gap: 18px;
+}
+
+.game-frame {
+  padding: 0px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(239, 246, 255, 0.95));
+  border: 1px solid rgba(124, 141, 176, 0.12);
+  box-shadow: 0 24px 60px rgba(69, 95, 154, 0.08);
+}
+
+#canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  background: #292926;
+}
+
+.start-hint {
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid rgba(42, 57, 86, 0.08);
+  color: #51556f;
+  box-shadow: 0 16px 38px rgba(80, 88, 124, 0.06);
+}
+
+.start-hint span {
+  display: inline-flex;
+  padding: 6px 12px;
+  margin: 0 6px;
+  border-radius: 999px;
+  background: #e8f0ff;
+  color: #26315e;
+  font-weight: 700;
+}
+
+.info-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.info-card,
+.start-card {
+  padding: 22px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(37, 57, 101, 0.08);
+  box-shadow: 0 22px 48px rgba(60, 82, 130, 0.06);
+}
+
+.title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 18px;
+}
+
+.title-row h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.info-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.38rem;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #4e5368;
+  line-height: 1.85;
+}
+
+.info-card li {
+  margin-bottom: 12px;
+}
+
+.start-card p {
+  margin: 0;
+  color: #5d627d;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.site-footer {
+  margin-top: 24px;
+  padding: 18px 24px;
+  box-shadow: 0 16px 45px rgba(60, 79, 127, 0.05);
+}
+
+.site-footer p {
+  margin: 0;
+  color: #5b6075;
+  font-size: 0.96rem;
+}
+
+@media (max-width: 900px) {
+  .page-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    padding: 18px 14px 30px;
+  }
+
+  .site-header,
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .game-frame {
+    padding: 14px;
+  }
+
+  .github-link {
+    margin-left: 0;
+  }
+}

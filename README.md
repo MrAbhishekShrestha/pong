@@ -13,7 +13,9 @@ A single-player Pong game built with TypeScript, RxJS and SVG.
 
 This project uses functional reactive programming to keep the game state immutable and driven by RxJS streams.
 
-See the full development write-up in [REPORT.md](REPORT.md).
+🚀 The game is deployed to Github Pages at: https://mrabhishekshrestha.github.io/pong/
+
+🧾 See the full development write-up in [REPORT.md](REPORT.md).
 
 ## Features
 
